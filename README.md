@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  Aspiring Software Engineer & Frontend Developer 💻
+  Aspiring Software Engineer 💻
 </p>
 
 ---
