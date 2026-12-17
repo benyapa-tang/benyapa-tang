@@ -35,7 +35,7 @@
 
 - **Database:**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL" />
 </p>
 
 - **Tools:**
