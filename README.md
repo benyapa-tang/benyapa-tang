@@ -27,14 +27,17 @@
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js,php" alt="Python, Java, C, JavaScript, PHP" />
 </p>
+
 - **Web:**
 <p>
   <img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS" />
 </p>
+
 - **Database:**
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 </p>
+
 - **Tools:**
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
